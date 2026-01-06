@@ -1,5 +1,5 @@
 body {
-    background-image: url('../assets/Fondo.jpg');
+    background-image: url('../assets/cafefondo.jpg');
     background-size: cover;
     image-rendering: auto;
     background-position: center;
@@ -45,7 +45,8 @@ h2 {
     background-color: #aa6d3c;
     border-radius: 15px;
     height: 45px;
-    padding: 0px 10px;
+    position:relative;
+    padding: 0px 28px;
 }
 
 .lg-input input {
@@ -55,6 +56,24 @@ h2 {
     border: none;
     height: 100%;
     color: #f0d6a3;
+}
+.lg-input .lg-icono{
+    position:absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #f0d6a3;
+    font-size: 18px;
+}
+.lg-input .lg-icono-ojo{
+    
+    position:absolute;
+    right: 10px;
+    top: 55%;
+    transform: translateY(-50%);
+    color: #f0d6a3;
+    font-size: 23px;
+    cursor: pointer;
 }
 
 .lg-input input::placeholder {
@@ -74,4 +93,14 @@ h2 {
     outline: none;
     border: none;
     font-size: 20px;
+}
+.lg-buttom:hover{
+    background-color: #aa6d3c;
+    outline: none;
+    color: #f0d6a3;
+}
+.lg-buttom:active{
+    background-color: #aa6d3c;
+    outline: none;
+    color: #f0d6a3;
 }
